@@ -22,6 +22,9 @@ The installer is self-contained for Windows x64. The destination computer does n
 - Test copy, settings import/export and log viewer
 - First-run configuration wizard
 - Automatic recovery after destination drive reconnection
+- Two independent backup destinations with optional service-side write-speed measurement
+- Restore preview with estimated space, previously removed frames and selective recovery
+- Automatic space alerts and a session report that shows copied, pending and failed files per destination
 
 ## Installation
 
@@ -49,7 +52,7 @@ Compare the result with `AstroFileSyncSetup-x64.exe.sha256` from the same releas
 
 ## Current version
 
-**4.2.1**
+**4.10.0**
 
 ## Support
 
