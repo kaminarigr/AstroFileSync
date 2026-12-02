@@ -25,6 +25,9 @@ The installer is self-contained for Windows x64. The destination computer does n
 - Two independent backup destinations with optional service-side write-speed measurement
 - Restore preview with estimated space, previously removed frames and selective recovery
 - Automatic space alerts and a session report that shows copied, pending and failed files per destination
+- Persistent queues, private SMB shares and identity checks for reconnecting NAS folders
+- SHA-256 checks before clearing a capture folder, plus browsing and recovery of retained versions
+- Windows background resource priority and fewer destination checks while idle
 
 ## Installation
 
@@ -52,7 +55,7 @@ Compare the result with `AstroFileSyncSetup-x64.exe.sha256` from the same releas
 
 ## Current version
 
-**4.10.0**
+**4.16.0**
 
 ## Support
 
