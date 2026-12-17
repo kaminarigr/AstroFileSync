@@ -10,17 +10,21 @@ Created by **YoruHikari** — [yoruhikari.gr](https://www.yoruhikari.gr/)
 
 The installer is self-contained for Windows x64. The destination computer does not need the .NET SDK.
 
+[Explore the new interface and setup guide](https://www.yoruhikari.gr/tools/astrofilesync)
+
 ## Highlights
 
 - Monitors an astrophotography source folder and copies completed files automatically
 - Stable-file detection to avoid copying files while NINA or another capture application is still writing them
 - Optional SHA-256 verification after each copy
 - Windows Service for continuous background operation
-- Tray dashboard with queue, progress, speed and live Matrix-style activity log
+- Dashboard with a 60-second speed chart and color-coded live activity
+- Night Vision Mode and optional AstroMotion status animation
+- Freeze and copy the activity log while transfers continue
 - Pause, resume and manual rescan controls
 - Configurable source and destination folders
-- Test copy, settings import/export and log viewer
-- First-run configuration wizard
+- Folder access checks, settings import/export without SMB credentials and a log viewer
+- Four-step setup wizard with permission and free-space checks
 - Automatic recovery after destination drive reconnection
 - Two independent backup destinations with optional service-side write-speed measurement
 - Restore preview with estimated space, previously removed frames and selective recovery
@@ -35,7 +39,8 @@ The installer is self-contained for Windows x64. The destination computer does n
 2. Run the installer as Administrator.
 3. Select the source folder used by your capture application.
 4. Select the destination or backup folder.
-5. Open AstroFileSync from the tray icon to view status or change settings.
+5. Review the folder checks and select **Save & start backup**.
+6. Open AstroFileSync from the tray icon to view status or change settings.
 
 Settings and logs are stored under:
 
@@ -55,7 +60,7 @@ Compare the result with `AstroFileSyncSetup-x64.exe.sha256` from the same releas
 
 ## Current version
 
-**4.16.0**
+**5.0.0**
 
 ## Support
 
