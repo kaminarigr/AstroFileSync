@@ -60,7 +60,9 @@ Compare the result with `AstroFileSyncSetup-x64.exe.sha256` from the same releas
 
 ## Current version
 
-**5.0.0**
+**5.0.1**
+
+This update fixes the old Windows Start menu icon that could remain after upgrading from 4.x. Run Setup over your existing installation or choose **Check for updates**.
 
 ## Support
 
